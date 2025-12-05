@@ -5,11 +5,6 @@ import java.io.PrintWriter;
 import java.net.ServerSocket;
 import java.net.Socket;
 
-/**
- * Server program for basic TCP socket communication.
- * It listens on port 6666, accepts one client, reads a message,
- * sends a reply, and closes the connection.
- */
 public class Server {
     // The port number the server will listen on
     private static final int PORT = 6666;

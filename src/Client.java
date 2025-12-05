@@ -4,11 +4,6 @@ import java.io.InputStreamReader;
 import java.io.PrintWriter;
 import java.net.Socket;
 
-/**
- * Client program for basic TCP socket communication.
- * It connects to the server on port 6666, sends a message,
- * reads the server's reply, and closes the connection.
- */
 public class Client {
     // The host and port number of the server
     private static final String SERVER_HOST = "localhost";
